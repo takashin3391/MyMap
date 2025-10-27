@@ -63,6 +63,7 @@ struct MapView: UIViewRepresentable {
     }
 }
 
+
 #Preview {
     MapView(searchKey: "羽田空港", mapType: .standard)
 }
